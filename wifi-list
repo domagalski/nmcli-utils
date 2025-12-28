@@ -1,0 +1,7 @@
+#!/bin/bash
+
+set -o errexit
+set -o pipefail
+
+echo "Scanning WiFi networks..."
+nmcli device wifi list --rescan yes
